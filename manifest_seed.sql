@@ -4,11 +4,10 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('.gitignore', 226, 'a743c883ddd8964aad8bf57b8c2948aa746c08a7aa3a17d21dd757744d7470c1', 'latest', 'game', NULL, NULL, FALSE),
 ('authlib-injector.jar', 341858, '795b276cb40855ed04dc7fcabc2a6d150de4600b542875a6522e65f6b25bca9f', 'latest', 'game', 'authlib injector', NULL, FALSE),
 ('forge-installer.jar', 8835110, '0ebcf198609f925e0018842a79473ef74fda78534f86d82f2c0fdb26449c1fa4', 'latest', 'game', 'forge installer', NULL, FALSE),
-('launcher-version.json', 1041, 'd21ce5254e0d912262c3c4b1e97d3c877bc41f685148311fe430c379de21be26', 'latest', 'game', 'launcher version', NULL, FALSE),
+('launcher-version.json', 956, '1d3009fcb5983d8f8af4c093e40a1feeb99490b8a9cea6e801427e6d46fca8bd', 'latest', 'game', 'launcher version', NULL, FALSE),
 ('options.txt', 9908, 'eac1a2424e921f7884608515a5bb128bc1cce972c8ea78ee1eb22545b3f114d8', 'latest', 'game', 'options', NULL, FALSE),
-('PWPLauncher_v4.1.17_portable.exe', 5680128, '0bea9f791e0ceec60981e24875f78eb6722b6b6d3f3ebfb66a69be2451c9988c', 'latest', 'game', 'PWPLauncher v', NULL, FALSE),
-('PWPLauncher_v4.1.18_portable.exe', 5682176, 'bfa3936424ddbe873b6535e01d18fd69014892e9c49ab29272e93df5543bb083', 'latest', 'game', 'PWPLauncher v', NULL, FALSE),
-('PWPLauncher_v4.1.19_portable.exe', 5682176, '944e5b4b84009ec11c9e9f269ce0e8ed1f6439837d4b853f7f1aedc3df756172', 'latest', 'game', 'PWPLauncher v', NULL, FALSE),
+('PWPLauncher_v5.0.1_portable.exe', 5827584, 'fea65c0ecdf1bedc91de2fc33a4dbe77672a089a74ec2b79f550830f55104492', 'latest', 'game', 'PWPLauncher v', NULL, FALSE),
+('PWPLauncher_v5.0.1_setup.exe', 2822214, 'a282a1844324ae61c9d73d756a6db6498fe210bf86e3f8991197e2841563e432', 'latest', 'game', 'PWPLauncher v', NULL, FALSE),
 ('config/BerezkaAPI.toml', 1104, 'f7d2b698e098d03d6c01492610164bde95ae3cfccdcefe50c4001b409cf3e94d', 'latest', 'config', 'BerezkaAPI', NULL, FALSE),
 ('config/connector.json', 144, '060e296a5fddce603e50034e3cdb6059c3a0e122d0aae3d85a0523341c82ea22', 'latest', 'config', 'connector', NULL, FALSE),
 ('config/curios-client.toml', 683, '3903cd1fcf402a8c155f21bb581eb78d26e067537cb8af0b24bb8b8be63b3b30', 'latest', 'config', 'curios client', NULL, FALSE),
@@ -21,7 +20,7 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('config/enhancedvisuals.json', 429, '0db28b852e68e602e80940bc108ec70784d8975a8921d80678a0b24b3e088fd9', 'latest', 'config', 'enhancedvisuals', NULL, FALSE),
 ('config/entityculling.json', 2228, 'e92e6772c4b6ec28b9c179c80831d56d11fc65064591424a120133d397b2ab49', 'latest', 'config', 'entityculling', NULL, FALSE),
 ('config/ferritecore-mixin.toml', 1493, 'e3ca99e0f233e3bcf8b6762a85b1139f716bf96644318fe9cb022c270461b287', 'latest', 'config', 'ferritecore mixin', NULL, FALSE),
-('config/fml.toml', 1118, '1ed9280977d03a3e6d0661ae5c7217b49a4c40e255c88c6811b12b1b28f69ea5', 'latest', 'config', 'fml', NULL, FALSE),
+('config/fml.toml', 1128, '30c905020cf7b89b8c258376b10140d8d3801a11061fd61dfcb9be641ccd8eb5', 'latest', 'config', 'fml', NULL, FALSE),
 ('config/forge-client.toml', 1602, 'a8448518860cd8b542dadf75521bfab981451775212ee1b51ddc646d998f9311', 'latest', 'config', 'forge client', NULL, FALSE),
 ('config/gunfireoverhaul-common.toml', 2421, '216090bad71d5e32aca4bec11ac11006ca8f796d809c6e9e852b73b1bbe0ee30', 'latest', 'config', 'gunfireoverhaul common', NULL, FALSE),
 ('config/immediatelyfast.json', 1060, 'f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa', 'latest', 'config', 'immediatelyfast', NULL, FALSE),
@@ -45,7 +44,7 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('config/sbwdroneconfig-common.toml', 14736, '072084db99fbcbb2725eb45810aa9568128dbc6cb4eabc4fb523d9e7f39f1ca6', 'latest', 'config', 'sbwdroneconfig common', NULL, FALSE),
 ('config/sbw_ew_addon-common.toml', 486, 'f6f1923e4135c59c29c87b3074f2a3dfb3d471cb714ec0a39237804b058918cd', 'latest', 'config', 'sbw ew addon common', NULL, FALSE),
 ('config/securitycraft-client.toml', 1928, 'f3df3ee263d3c039af3053dc3c2c7c03c990749d5771e61e22ba4780f5b2f147', 'latest', 'config', 'securitycraft client', NULL, FALSE),
-('config/simple-custom-early-loading.json', 517, 'fdecbe31c4bf59635acd1797299010dbd16fe842e764eab6cac6a058c1139d6d', 'latest', 'config', 'simple custom early loading', NULL, FALSE),
+('config/simple-custom-early-loading.json', 12757, '4846eaa9abd25240a8cb417c23033e6121bb36327cbb7a8939b977ee668b1430', 'latest', 'config', 'simple custom early loading', NULL, FALSE),
 ('config/sodium-extra-options.json', 1461, 'fcbbbe7b2ec653da17b80dd0075afe1a57418560067d8936232d06b6dd998783', 'latest', 'config', 'sodium extra options', NULL, FALSE),
 ('config/sodium-extra.properties', 360, 'a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70', 'latest', 'config', 'sodium extra', NULL, FALSE),
 ('config/superbwarfare-client.toml', 4765, '7b3ff87329c967bb7088dda58a3006b47cfdd4ed92fa17f18b58591d03166320', 'latest', 'config', 'superbwarfare client', NULL, FALSE),
@@ -73,7 +72,24 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('config/fabric/indigo-renderer.properties', 282, '565825332bf6abd2fb53bf93362817b125bd65ec5f0cebb953d997d3ee82116a', 'latest', 'config', 'indigo renderer', NULL, FALSE),
 ('config/fpvdrone/fpvdrone.json', 14051, 'c7fd01c0585806e0298d18b9b4ad8fe3c5e8dea97af29e94fb28e45dbe3da74e', 'latest', 'config', 'fpvdrone', NULL, FALSE),
 ('config/simple-custom-early-loading/pwp_background.png', 246, 'eda44b847b3953f94468925e6b6b0f677628b650da09421f66b7922204e4741b', 'latest', 'config', 'pwp background', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_corner_bl.apng', 14487, '9c5d0b94ccffd74ea500cd31613896021b8f190254921a3f344b145c7c1c35e0', 'latest', 'config', 'pwp corner bl', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_corner_br.apng', 13890, 'cbc2cc1c2bfb4ac7f43d5ee43b679a4d1ef6a76a4a4f2a79b5cd355386424358', 'latest', 'config', 'pwp corner br', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_corner_tl.apng', 12771, 'e453465af26e7d8960ff2327e0c623c4fff1a378c62746167c722c021339a3d4', 'latest', 'config', 'pwp corner tl', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_corner_tr.apng', 13255, '50e0b282094dee958347558253cc9b9ad43841128f36681e67db080864b73b0b', 'latest', 'config', 'pwp corner tr', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_egg_pigeon.apng', 73660, '5026a95a7146c67b9ebe746d813cd1ea0c4e91ab46fd412f499467e37c19ffde', 'latest', 'config', 'pwp egg pigeon', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_intro.apng', 1343901, '1fa6a09ffcc77f9112bf89b4cb80986f454d83591d27db8632497269bd42258e', 'latest', 'config', 'pwp intro', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_intro_typo.apng', 1773519, '89b8d159b3cfd4ef2eafaa93e780d7c36fc1dca4c3a889c4e1d3ef8e68c4018d', 'latest', 'config', 'pwp intro typo', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_loading_0.png', 943946, 'e7bef360fc820c364c4ee87e1e89c2b5fbfe54cb419c8833ee3d07fcd9ea0de2', 'latest', 'config', 'pwp loading 0', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_loading_1.png', 1097270, '5db5d3d2a13d90726b0a027767e0da1572ce3ad12beb5d99b7bd40a8026961c2', 'latest', 'config', 'pwp loading 1', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_loading_2.png', 1135965, '2795ab0beccb349fc9d43ec47627ea3b7234a99188b4fc0dc103ba33a38916f3', 'latest', 'config', 'pwp loading 2', NULL, FALSE),
 ('config/simple-custom-early-loading/pwp_logo.png', 3386, '6975279534770fd3c00b76287a321e1ddcede65a413db0df87c55fc060436193', 'latest', 'config', 'pwp logo', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_none.png', 118, '9ab8374e77865606a2426e3d22628f717914472431de1d9d8ee9690d319850a0', 'latest', 'config', 'pwp none', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_outro_logo.apng', 809567, 'b7cd41011d6ac3d5c1f8f6302210b2a5d8c549a942fc8f1b4a54e62555d4e90e', 'latest', 'config', 'pwp outro logo', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_outro_streak.apng', 207162, '5d47dc0df0c59b22202e4995649155e452935a84f6619686f1dc246e32abc6c3', 'latest', 'config', 'pwp outro streak', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_progress.apng', 119202, '9b01254264a56ddf0f240d15a1e9751192ac102cd158cf21ef0c054a8adaf857', 'latest', 'config', 'pwp progress', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_radar.apng', 984397, 'f163f74402cd95f37c3b445ecb7ec1ce92db20e4e76f0b274a7dfa2dac910cbf', 'latest', 'config', 'pwp radar', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_radar_pigeon.apng', 982543, '69dde5616bb4f3140ee5acd46459e141863e03847dd6fd47add1bda52c631e5d', 'latest', 'config', 'pwp radar pigeon', NULL, FALSE),
+('config/simple-custom-early-loading/pwp_shine.apng', 92139, 'cb57d20b31d9aadbb3c3765875449340b809b06d3526d054ec0124586b140139', 'latest', 'config', 'pwp shine', NULL, FALSE),
 ('config/simplevoicedistance/client.toml', 620, '18dbbd78ad29ef48f111086c46b63ba06a671a93470353556854c33d1e43476b', 'latest', 'config', 'client', NULL, FALSE),
 ('config/sound_physics_remastered/occlusion.properties', 4612, 'cb08fad009eefaaf888bb4324c351ac426a49fb0db7cb75c4fddbcdcf8d8f414', 'latest', 'config', 'occlusion', NULL, FALSE),
 ('config/sound_physics_remastered/reflectivity.properties', 4500, 'bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923', 'latest', 'config', 'reflectivity', NULL, FALSE),
@@ -104,7 +120,7 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('mods/EnhancedVisuals_FORGE_v1.8.29_mc1.20.1.jar', 4728085, '355816d5a2fae14fe98089a359af5192477d78ccbbccf175d5dfc1a9552cbb73', 'latest', 'mod', 'Enhanced Visuals', NULL, FALSE),
 ('mods/entityculling-forge-1.10.5-mc1.20.1.jar', 1590221, 'db0ee6aaf7e78d758885969e1d237e6efef07109195d4bb81fa06b304ddc12aa', 'latest', 'mod', 'entityculling', NULL, FALSE),
 ('mods/Explosion-Overhaul-0.2.3.0-forge-.jar', 84444256, 'feac2ed262604f01e74609acdeba83c9b0bbe2b602ba0da40196fb1041f2c64f', 'latest', 'mod', 'Explosion Overhaul', NULL, FALSE),
-('mods/fcp-1.2.0.jar', 56059595, '03c3d37d822f96184024622ac751d6606c060c3b9e3e94ca696e73efe5117e4f', 'latest', 'mod', 'fcp', NULL, FALSE),
+('mods/fcp-2.0.0.jar', 180838976, '8bcfd35d393c28812dc5fbb426b4b0691ce280644174b458dbf7ae3687c0c105', 'latest', 'mod', 'fcp', NULL, FALSE),
 ('mods/ferritecore-6.0.1-forge.jar', 123034, '9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54', 'latest', 'mod', 'ferritecore', NULL, FALSE),
 ('mods/geckolib-forge-1.20.1-4.8.4.jar', 1038209, 'c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747', 'latest', 'mod', 'geckolib', NULL, FALSE),
 ('mods/guccivuitton-1.20.1-0.2.2.jar', 1598544, '9247e55f20acf8ec89af56d4ad45fcc8fe08bee9f7189421ef31835f3516bd57', 'latest', 'mod', 'guccivuitton', NULL, FALSE),
@@ -117,10 +133,9 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('mods/komodo-if-compat-1.0.0.jar', 30632, '772493d14dd36b506db6616cb8de202aa93a7ffc3fae62e68aaf06a22b15a8f8', 'latest', 'mod', 'komodo if compat', NULL, FALSE),
 ('mods/kotlinforforge-4.12.0-all.jar', 7442998, '6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae', 'latest', 'mod', 'kotlinforforge', NULL, FALSE),
 ('mods/leaningornot-1.20.1-0.2.0-BETA.jar', 61174, 'b264085509466a88695dd8e9f24de0455c8cba1eb427570d43b51173ecb74b78', 'latest', 'mod', 'Leaning Or Not', NULL, FALSE),
-('mods/lrtactical-1.20.1-0.4.1.jar', 5439652, '42f3b2f5a4194baa10ce76720b5770290a64105634f0dcd9182fc0ef33800e6e', 'latest', 'mod', 'lrtactical', NULL, FALSE),
+('mods/lrtactical-forge-1.20.1-0.4.4.jar', 6623446, '0cde358e4828d5781ec4feb30f8a5b08efaea94a0b103670e4c766d6ce54ed1c', 'latest', 'mod', 'lrtactical', NULL, FALSE),
 ('mods/matmos_tct-7.5-forge-1.20.1.jar', 29075445, '6d227e4b32ff63672dcd8cc0b6048fc1b8f93596c64d0e662c0ec94d85ee7301', 'latest', 'mod', 'matmos tct 7.5', NULL, FALSE),
 ('mods/maxstuff-1.8.2_ammofix.jar', 33738744, '8f1d99b5d8901b382c76e00e146505cd155e25a102ad8ddb4a2ff57e1ceedbbe', 'latest', 'mod', 'maxstuff', NULL, FALSE),
-('mods/MCSP-1.20.1-V1.0.10.jar', 5791908, '8986038032ba2895ee0f5084e8915c25ccbc60690d5dd176ca770e56abd13800', 'latest', 'mod', 'MCSP', NULL, FALSE),
 ('mods/memoryleakfix-forge-1.17+-1.1.5.jar', 227925, '925c3db4e1d085a43c4d2beaa4eec18367c22abc90c2ce8594b8a129fd3f28dd', 'latest', 'mod', 'memoryleakfix', NULL, FALSE),
 ('mods/modelfix-1.15.jar', 45246, '35f27982242a3ea58c526204a28704ddf355d19bb2e9b0ff10f9585c255a4f16', 'latest', 'mod', 'modelfix 1.15', NULL, FALSE),
 ('mods/modernfix-forge-5.27.58+mc1.20.1.jar', 990660, 'f44b48000387398bae450814c78cb2fb483a5608d50a64d27d944d1797f0637f', 'latest', 'mod', 'modernfix', NULL, FALSE),
@@ -134,37 +149,30 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('mods/PassableFoliage-1.20.1-forge-8.2.1.jar', 30618, '15c215f1782c21f1ee1295eae3a5e96386eefc790247f5f32bd74893b967ec14', 'latest', 'mod', 'Passable Foliage', NULL, FALSE),
 ('mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar', 181437, '90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691', 'latest', 'mod', 'player animation lib', NULL, FALSE),
 ('mods/pointblank-forge-1.20.1-1.11.1.jar', 17452885, 'df6f6f1773c62e8fdfe6f15e4be87c44dbbbb26335b9c6153482ca1b81ac4f61', 'latest', 'mod', 'pointblank', NULL, FALSE),
-('mods/pwp-blast-protection-1.0.0.jar', 14045, '911a12d7a8e21d06e88dcef7522a1bd9326e7874be3748c8d32fea0c28ba8b32', 'latest', 'mod', 'pwp blast protection', NULL, FALSE),
-('mods/pwp-core-client-1.0.1.jar', 4832663, '8bb286d1599f1eba6c8510574f00ee9991081cf7c03c7d98295c503260f0eacf', 'latest', 'mod', 'pwp core client', NULL, FALSE),
-('mods/pwp-core-server-1.0.2.jar', 40605, '355008fdfecf9c04b7c673f3250b1be2fe61814cebb6f453cf4602ddd8dfae33', 'latest', 'mod', 'pwp core server', NULL, FALSE),
-('mods/pwp-cosmetics-1.0.0.jar', 23470, '6fc5407ad77315c195cc85c1eb4583e411e4687dbcc964c11347faf59ca236c8', 'latest', 'mod', 'pwp cosmetics', NULL, FALSE),
-('mods/pwp-limits-1.0.3.jar', 20038, 'cfabe6d0fef77f54fc15e4e91582864b12b635ce483723fc5ef27a40c5c856a9', 'latest', 'mod', 'pwp limits', NULL, FALSE),
-('mods/pwp-lobby-1.0.0.jar', 76339, 'd228e590375cb7e8fc07d502fbb1d3027b4921583a1fe83f3e73ebf7d028bfdb', 'latest', 'mod', 'pwp lobby', NULL, FALSE),
-('mods/pwp-medicine-1.0.3.jar', 97895, '3caaf4a47af7cf46120cec7a07c8ce61b84143b5aa621ed4f643251444760c5f', 'latest', 'mod', 'pwp medicine', NULL, FALSE),
-('mods/pwp-movement-1.0.0.jar', 6730, 'c6b2b70ec196b5b46155e289863a60fc9435c6990207da6b3328e740d6e26fcb', 'latest', 'mod', 'pwp movement', NULL, FALSE),
-('mods/pwp-warfare-1.0.1.jar', 13418484, 'b207064cf7819c0a313ea4e81e8c6b2165517709b9f666f4601eb5c612ed1d83', 'latest', 'mod', 'pwp warfare', NULL, FALSE),
+('mods/pwp-core-2.0.0.jar', 9574959, '63c7ea65a62166971cd66fe6a292cd5953691b7a37e981af12eddba09accd80c', 'latest', 'mod', 'pwp core', NULL, FALSE),
+('mods/pwp-game-2.0.0.jar', 18508672, 'a7b29dc83ebb116ec5a994e0c6ffd518287a53e7bc7ded9a2e3d347e5c7374ca', 'latest', 'mod', 'pwp game', NULL, FALSE),
 ('mods/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar', 568608, '32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da', 'latest', 'mod', 'Rubidium Extra', NULL, FALSE),
 ('mods/saturn-mc1.20.1-0.1.3.jar', 92319, '7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8', 'latest', 'mod', 'saturn mc', NULL, FALSE),
-('mods/sbw_ew_addon-1.1.1+1.20.1.jar', 1875699, 'a2256e28036beea119c9eaa38349963525432301dde1f03742fdaac5265b7d9f', 'latest', 'mod', 'sbw ew addon', NULL, FALSE),
+('mods/sbwchunkload-2.4.1.jar', 97573, 'c968c449221d9b9f571229dbc55038581bfc1a26b72281aaaf07bedd9d8f4f06', 'latest', 'mod', 'sbwchunkload', NULL, FALSE),
 ('mods/sbw_mavic_extender-1.20.1-Forge-1.1.1.jar', 34152, '9d156e4d5d482bffc09c20e246dee50a2afcf341994e2edc52ff0473d6cc03ec', 'latest', 'mod', 'sbw mavic extender', NULL, FALSE),
 ('mods/SimpleCustomEarlyLoading-2.2-forge.jar', 895996, '3d12ec8f575c19c16e8cbb6df6c9a67051a52fc21b318e5ab13bf4ff0b0f8b9d', 'latest', 'mod', 'Simple Custom Early Loading', NULL, FALSE),
 ('mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar', 41044, '5a0d2682493ffa7b140a7b81f0d1e70c7536c97969397cf9e718e31391b5b9d5', 'latest', 'mod', 'smoothboot(reloaded) mc', NULL, FALSE),
 ('mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar', 206984, '1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108', 'latest', 'mod', 'Sound Physics Remastered', NULL, FALSE),
 ('mods/spark-1.10.53-forge.jar', 3114590, 'eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed', 'latest', 'mod', 'spark', NULL, FALSE),
 ('mods/starlight-1.1.2+forge.1cda73c.jar', 110583, 'e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500', 'latest', 'mod', 'Starlight', NULL, FALSE),
-('mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar', 31691019, 'a833e52974e31d7cb912386104ae1c92f01e119ca2f319d762fff1473fca5ec7', 'latest', 'mod', 'superbwarfare', NULL, FALSE),
-('mods/superbwarfaredronehud-1.0-R.jar', 1975055, '33b9320898823c45e75dbc1ea00a0dda999cde3961bbd137d025763a22d20627', 'latest', 'mod', 'superbwarfaredronehud 1.0 R', NULL, FALSE),
-('mods/superb_extras-1.1.0.jar', 139938, '3fe2324a2f2cd18b20d0b7f0860b5ecbb754458f17a2e4848fe7933741463a43', 'latest', 'mod', 'superb extras', NULL, FALSE),
+('mods/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar', 42118965, '559930003f638080de648a8621821d785158768c3f69a762094ef4c8d3c4cc12', 'latest', 'mod', 'superbwarfare', NULL, FALSE),
+('mods/superbwarfaredronehud-1.20.1-forge-2.1.jar', 2049643, 'd089ef0a2e4e74c7438bc020e2f348cb75c99e5298b515a15bcc75b9d41f9a03', 'latest', 'mod', 'superbwarfaredronehud', NULL, FALSE),
+('mods/superb_extras-1.1.2.jar', 143482, '6353c9345e2a366c2202e82c89b6c672fab28cf42d4eb36d6eb364892d4e22a0', 'latest', 'mod', 'superb extras', NULL, FALSE),
 ('mods/suppressionmod-1.1.1.jar', 60792, 'a300cce97ca128b5e97954f9fdb269f7de3b3478243e655279371e276fcb0896', 'latest', 'mod', 'suppressionmod', NULL, FALSE),
 ('mods/survival_instinct-1.0.2-forge-1.20.1.jar', 2136620, '9f73d8ec5fcf6bb6641f46c0484c63dbfc4ed883c73f7dbbad38de8fcc753e62', 'latest', 'mod', 'Survival Instinct', NULL, FALSE),
 ('mods/tacticalmovement-1.0.0.jar', 9460, '916442ff3bcfaa3a5fed6a639b34a139500f95095783ba2bdae69683877bcc38', 'latest', 'mod', 'Tactical Movement', NULL, FALSE),
-('mods/tacz-1.20.1-1.1.8-hotfix.jar', 57465167, '9ed8ada1283ed7a793a70cc1b51c4a340f367ce84707e1a7b8cf21ee3d288d77', 'latest', 'mod', 'tacz', NULL, FALSE),
-('mods/tacz-tweaks-2.14.2-all.jar', 1930028, 'e0a9aeea1b764910fa4201391089759e338002c89a19a98b296f1c9f27fd836f', 'latest', 'mod', 'tacz tweaks', NULL, FALSE),
-('mods/taczadditions-1.20.1-1.1.1.jar', 117741, '9ea959b6da5543f23a72691f65c32f3f3cf1fb8d0f019118f274961971ff4caf', 'latest', 'mod', 'taczadditions', NULL, FALSE),
-('mods/taczaddon.jar', 130691, '627250796c74e236042eee63c26e479197840dc93feeb800eb856b080925b9e8', 'latest', 'mod', 'taczaddon', NULL, FALSE),
-('mods/tacz_x_guns_lights_addon-2.4.3.jar', 91157, 'c8d92bb0ae9a2871e59d096d499139cc72ce3122d218a0a2497dd5e461fc5a0a', 'latest', 'mod', 'tacz x guns lights addon', NULL, FALSE),
+('mods/tacz-forge-1.20.1-1.2.0-hotfix.jar', 68740249, '6b26506e73cfbc8ad56c39d4da09b9463dfa7e23b8b13389b80354e526548f5d', 'latest', 'mod', 'tacz', NULL, FALSE),
+('mods/tacz-pip-scope-0.1.0-pwp.jar', 10094632, 'bff5747e2041783813a583053a24cb1b49f12e4fb2ff00f789ee959c65275238', 'latest', 'mod', 'tacz pip scope', NULL, FALSE),
+('mods/tacz-tweaks-2.15.0-all.jar', 1925582, 'c2619b151479ea262ccc345513b3e0289653f3a53cdfa6b8c6c92083705a11d6', 'latest', 'mod', 'tacz tweaks', NULL, FALSE),
+('mods/taczaddon-1.2.0-hotfix-forge-1.20.1.jar', 520466, '2d8d06acaf1ee6443f3f00e88c19d3e561c1ee8e67887ca1614faa52be03672c', 'latest', 'mod', 'taczaddon', NULL, FALSE),
+('mods/tacz_x_guns_lights_addon-2.9.0.jar', 136716, '5a098fbc68518b2faf030ef95864366ee04afe710237de16587cf7561703842e', 'latest', 'mod', 'tacz x guns lights addon', NULL, FALSE),
 ('mods/TCTcore-1.20.1.jar', 822737, '03d0b937f1615a9b9b333e7d889ffd16da587e720e6dba930c855bc0a99c413e', 'latest', 'mod', 'TCTcore', NULL, FALSE),
-('mods/uncomplicated-fpv-1.0.0.jar', 1303674, 'fd41efa6914a8d96680bf3de9efd20fd7b117165989898726b4265c269bbb597', 'latest', 'mod', 'uncomplicated fpv', NULL, FALSE),
+('mods/uncomplicated-fpv-1.1.1-pwp.jar', 1269822, 'c368a9c82c3f7f8ead268a4e2e38b9399e9b673df2e791a8b4ef15c111c1616c', 'latest', 'mod', 'uncomplicated fpv', NULL, FALSE),
 ('mods/voicechat-forge-1.20.1-2.6.20.jar', 4911858, '6229285ebbd98bf62568387daa999a241cc9f2418b16ece641d238a9efcae4fb', 'latest', 'mod', 'voicechat', NULL, FALSE),
 ('mods/vvp-beta-1.20.1-0.2.1.jar', 26596009, 'f8677433f2e5dcdee11a153f08f840fbfdea60c351e878a6697788e89dfc49e2', 'latest', 'mod', 'vvp beta', NULL, FALSE),
 ('mods/WRB-Armor-0.4.1.jar', 934785, '0f79b2731c6d158e896c0950586c763756eb08b176daf7e3406a1e4539619fcb', 'latest', 'mod', 'WRB Armor', NULL, FALSE),
@@ -184,12 +192,8 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('shaderpacks/photon_v1.3b.zip', 3800987, '120897768eaa8cb1f14a3e98f88dff009ae3204ee3b96904a4fe8586edfc1ead', 'latest', 'shader', 'photon v1.3b', NULL, TRUE),
 ('tacz/.export-state.json', 527, '198e895ea5d2cf05df394a55f0436c24779274066b2524c332441a47744739a5', 'latest', 'game', '.export state', NULL, FALSE),
 ('tacz/cibr_guns_pack.zip', 57546590, '40797ee6fc734de14e3065e80f85a61efa67207af9914d24084b3b680a8aba60', 'latest', 'game', 'cibr guns pack', NULL, FALSE),
-('tacz/endlessammo.zip', 92127, '10057286f1368a48c5169d8f2b4e486ad255173852145ef99dc55edf726413bc', 'latest', 'game', 'endlessammo', NULL, FALSE),
-('tacz/gucci_vuitton_attachment.zip', 1526593, '00bac68ea3502e879836a5088f1dcfb6df436d3e6dd2fa4b0cb84aeda55b06a2', 'latest', 'game', 'gucci vuitton attachment', NULL, FALSE),
-('tacz/maxstuff.zip', 32643424, '7e0b8890064774e56fca445f08b86c03d365d6f2f0c198c0baab74a34de277d6', 'latest', 'game', 'maxstuff', NULL, FALSE),
 ('tacz/rfp_pack.zip', 37585964, '270a1bbb457337c37ab364fef174a16fbe5c9309a98ee9f70c24b6aa32dde346', 'latest', 'game', 'rfp pack', NULL, FALSE),
 ('tacz/tacz-pre.toml', 222, '410ba74dc6cb6c070db25c8fcfc0657b02a0523a3a25722da8e6f4310215d133', 'latest', 'game', 'tacz pre', NULL, FALSE),
-('tacz/tacz_default_gun.zip', 51441603, 'f0ef12e3c76ebdf673b4d83bd921f66a522165a4e8b99e8ef2803d5bb66f073c', 'latest', 'game', 'tacz default gun', NULL, FALSE),
 ('tacz/[Tacz1.1.7+]CIBR_GunsPack_v0.3_1.1.7.zip', 57546590, '40797ee6fc734de14e3065e80f85a61efa67207af9914d24084b3b680a8aba60', 'latest', 'game', '[Tacz', NULL, FALSE),
 ('tacz/endlessammo/gunpack.meta.json', 25, '20bdc5841a3e070dc2c9771120dba02e96b4a8296f4e8c11b33091d141f54272', 'latest', 'game', 'gunpack.meta', NULL, FALSE),
 ('tacz/endlessammo/assets/ea/gunpack_info.json', 471, 'aefa309bf0a1478f9b523018b07833539425c075c471d8de555efa5404f9a29d', 'latest', 'game', 'gunpack info', NULL, FALSE),
@@ -495,12 +499,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_fss5_geo.json', 35585, 'ae9958519a4c7e93923cd5d6d7c0c991eb3c1e5b0dddddce348ca362a69e96e1', 'latest', 'game', 'muzzle s fss5 geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_gogol9_geo.json', 45807, '24ed9fa73982e1149581d6ab7698173062605f48dfb8ec1869426c27b9424821', 'latest', 'game', 'muzzle s gogol9 geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_gsx_geo.json', 27126, '2441e31b5e6de3abc1d9ebd0284b387354e9fbaf67c770a9356db142c5dac5a1', 'latest', 'game', 'muzzle s gsx geo', NULL, FALSE),
-('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_osprey_geo.json', 16283, 'f2fce0b743833c8d77a17d433e0252d9dab507c2cf0411eb7b4a9e933a1d4102', 'latest', 'game', 'muzzle s osprey geo', NULL, FALSE),
+('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_osprey_geo.json', 16283, 'f2fce0b743833c8d77a17d433e0252d9dab507c2cf0411eb7b4a9e933a1d4102', 'latest', 'game', 'muzzle s osprey geo', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_widemouth_geo.json', 21632, '24d9f65e1a3ca689a3a1692f2a5371a692b9d5fbf14f240ddc2d3110ee62c453', 'latest', 'game', 'muzzle s widemouth geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/muzzle_s_z60_geo.json', 53224, '57e7d43618f8bf986d6cee5e15165808f6a8c7482521d6a7bf765e1cf97f2d8b', 'latest', 'game', 'muzzle s z60 geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/nsic_sight_geo.json', 48109, 'cc8511dcbfeacf5576a992dc0302424d59f1f688380287bcfda6d2d11303eecd', 'latest', 'game', 'nsic sight geo', NULL, FALSE),
-('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/scope_bojin1_geo.json', 34331, 'cca47e638ebfb1555431de68b72d8c5f932966fbbf6a0bfb0366e0f2f2c49a96', 'latest', 'game', 'scope bojin1 geo', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/scope_bojin1_geo.json', 34331, 'cca47e638ebfb1555431de68b72d8c5f932966fbbf6a0bfb0366e0f2f2c49a96', 'latest', 'game', 'scope bojin1 geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/scope_holosun_geo.json', 89909, 'cd701f0e3a34cb3d481cdfe450ebbc29263e27d2581083da2248767e19e24bfc', 'latest', 'game', 'scope holosun geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/scope_karrina_geo.json', 170629, '5a6c3c9ccc5dd67247649b6281dc1fee3e2b6420188db0c2b7e96ba4d5e1d383', 'latest', 'game', 'scope karrina geo', NULL, FALSE),
 ('tacz/gucci_vuitton_attachment/assets/gucci_attachments/geo_models/attachment/scope_re.json', 60512, '258a88461f05956622c0339ccf42950a6b3330c5ed16b05dabe22c9d8d5914cc', 'latest', 'game', 'scope re', NULL, FALSE),
@@ -996,12 +1000,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/maxstuff/assets/maxstuff/display/attachments/sight_okp7_ak_display.json', 485, 'f242e0e7621bc8900ab51b61f9d267535cab8ee1da2623feffcef04c70624c15', 'latest', 'game', 'sight okp7 ak display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/attachments/sight_rmr_dot_raised_display.json', 986, '31b3f0519e6726de2f2f61556300bf135eb483f4c81edf0e9db3fa60afed79c6', 'latest', 'game', 'sight rmr dot raised display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/attachments/sight_sro_dot_raised_display.json', 1074, 'd75a94c9b0a2b4903acf44d779da0178a9c69c442ac3b2b2e819446e01c6b922', 'latest', 'game', 'sight sro dot raised display', NULL, FALSE),
-('tacz/maxstuff/assets/maxstuff/display/attachments/speed_mag_display.json', 184, '8825af2b5e74a189de4c490777cf1bf5b53bff4704d0705da72fd055ad259846', 'latest', 'game', 'speed mag display', NULL, FALSE),
+('tacz/maxstuff/assets/maxstuff/display/attachments/speed_mag_display.json', 184, '8825af2b5e74a189de4c490777cf1bf5b53bff4704d0705da72fd055ad259846', 'latest', 'game', 'speed mag display', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/maxstuff/assets/maxstuff/display/attachments/stock_ak_ar_display.json', 331, '9dde735bda87df9a955a6e16e7a82d04dcb0ce3f3e26ec7b1b1a5b4175a84ddf', 'latest', 'game', 'stock ak ar display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/attachments/supressed_brake_display.json', 313, 'a7c78397329908dadfeeda0137a7b158a32cfb63832f8804f883d674d9b41870', 'latest', 'game', 'supressed brake display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/attachments/tac_laser_display.json', 1380, '55545561ba5bee4200671603520b7a1cd5e2aa5f47098ae63d7839982022d745', 'latest', 'game', 'tac laser display', NULL, FALSE),
-('tacz/maxstuff/assets/maxstuff/display/attachments/underbarrel_chainsaw_display.json', 426, '16138b8c29a5be0105b98dc9fae1213dd4220ba5837f107e08dfa17d0a49b955', 'latest', 'game', 'underbarrel chainsaw display', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/maxstuff/assets/maxstuff/display/attachments/underbarrel_chainsaw_display.json', 426, '16138b8c29a5be0105b98dc9fae1213dd4220ba5837f107e08dfa17d0a49b955', 'latest', 'game', 'underbarrel chainsaw display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/attachments/underbarrel_flashlight_display.json', 432, 'd161b32c4fd71908967da73653efa70f43051ad7f8c40368b72f2c332027d56c', 'latest', 'game', 'underbarrel flashlight display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/attachments/vuduu_display.json', 1160, '006ab4e9ecacc90d529866e3ae373ea012365830883bf3d86198804d108b97a8', 'latest', 'game', 'vuduu display', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/display/guns/1851_navy_display.json', 1908, '02dec2e048d43858374a2836a5a0a637b3e064b98334f814f6fc45b61d3293ac', 'latest', 'game', '1851 navy display', NULL, FALSE),
@@ -1497,12 +1501,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/lod/tac_laser.png', 2425, '236c05c3572044c2602751fc14a023fc2ada380f5388554f7190048cc47e1315', 'latest', 'game', 'tac laser', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/a3_grip.png', 4054, 'b534d3c29912466678099dc5aca734d39730c281fd95d6590c9c319c5d89a0f9', 'latest', 'game', 'a3 grip', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/canted_irons.png', 3846, '12cfb9f9015db2eb17a8e82786f6792eb4b09e784faef060cdf0e1debfbbcaca', 'latest', 'game', 'canted irons', NULL, FALSE),
-('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/dmr_extended_mag_1.png', 987, 'b3229b020b0c48605fe309a6ab7efeaf498f390b03b31558dad58b7df70767ff', 'latest', 'game', 'dmr extended mag 1', NULL, FALSE),
+('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/dmr_extended_mag_1.png', 987, 'b3229b020b0c48605fe309a6ab7efeaf498f390b03b31558dad58b7df70767ff', 'latest', 'game', 'dmr extended mag 1', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/dmr_extended_mag_2.png', 1024, '1092f3f57f9615ae2d5085a1a690a1afdb192602888d013be2f6a5ef9c3b3c7b', 'latest', 'game', 'dmr extended mag 2', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/dmr_extended_mag_3.png', 1036, '483f3c7aff3e27b4029a45eacf8bbd5fb2fef0bf45ca426296fafe7d2ceb1fab', 'latest', 'game', 'dmr extended mag 3', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/glaser.png', 964, '7666ab6efcebeb2dbe20e8f412e6813a23ba0a425dfcf9a6b22660d261ddcf7a', 'latest', 'game', 'glaser', NULL, FALSE),
-('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/hera_cqr_stock.png', 3590, '7a19694554a7b7474bf8fb864314f551a5de2633246e27ab9d471bffb69390cd', 'latest', 'game', 'hera cqr stock', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/hera_cqr_stock.png', 3590, '7a19694554a7b7474bf8fb864314f551a5de2633246e27ab9d471bffb69390cd', 'latest', 'game', 'hera cqr stock', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/hera_cqr_stock_tan.png', 4798, '2b60ccee0f41e28f09c5454bd491e99a2d7bff5715decbc393bb5e7d036091bd', 'latest', 'game', 'hera cqr stock tan', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/loudener.png', 3071, 'fdeefa118ad68e964cd0294560ff2f261cb4bfd64be5f9d9d30459299fd9f73b', 'latest', 'game', 'loudener', NULL, FALSE),
 ('tacz/maxstuff/assets/maxstuff/textures/attachment/slot/retro_2x_ak.png', 4773, 'b76a473a3d35197a5cc8928b275a0c5b0199bd499d838ee8e3d3bd22e065a15d', 'latest', 'game', 'retro 2x ak', NULL, FALSE),
@@ -1998,12 +2002,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/maxstuff/data/maxstuff/data/guns/dragonuv_svdm_data.json', 1854, 'e106f38d1a0fd1d7e0fb6d48be967186530caba382777bb63d54ba326489ec81', 'latest', 'game', 'dragonuv svdm data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/dragonuv_svds_data.json', 1837, 'daa9da546d9b3507091859a237dfcdd53689b05c988d945c27c1c0ad111b616e', 'latest', 'game', 'dragonuv svds data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/dragonuv_svd_data.json', 1841, '4a1ad8f57e3a5af6b704f9cc4c70e5e065689cfddbc26343b084eb70f2ca51c7', 'latest', 'game', 'dragonuv svd data', NULL, FALSE),
-('tacz/maxstuff/data/maxstuff/data/guns/excaliber_data.json', 2441, 'a7e36abaf320008149f31fa7f9a17ca67269f8c7417ccf1b5acb3dea8f5d59a5', 'latest', 'game', 'excaliber data', NULL, FALSE),
+('tacz/maxstuff/data/maxstuff/data/guns/excaliber_data.json', 2441, 'a7e36abaf320008149f31fa7f9a17ca67269f8c7417ccf1b5acb3dea8f5d59a5', 'latest', 'game', 'excaliber data', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/maxstuff/data/maxstuff/data/guns/g36_data.json', 2349, '28974e30ad01916c96a29ae880b4cb1505c321eaa8ac87988afd7702c6302c68', 'latest', 'game', 'g36 data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/genesis12_data.json', 2432, '403bdc1b9ecfa23dde71f2abba94d2807f38dc4abe98e02b7f7a821583f7d265', 'latest', 'game', 'genesis12 data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/genesis12_dragons_breath_data.json', 2467, '224a886c0ed86efec90962f84aa2473b96fc41aed63878788e1fae53da1968e4', 'latest', 'game', 'genesis12 dragons breath data', NULL, FALSE),
-('tacz/maxstuff/data/maxstuff/data/guns/genesis12_fl_data.json', 2440, '3776704e854c6ec759da6347fe01f241d768d198908494b7bd09a01eb21baa23', 'latest', 'game', 'genesis12 fl data', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/maxstuff/data/maxstuff/data/guns/genesis12_fl_data.json', 2440, '3776704e854c6ec759da6347fe01f241d768d198908494b7bd09a01eb21baa23', 'latest', 'game', 'genesis12 fl data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/glock_18c_data.json', 1698, '916e2b8c1505558967e1f254943c5f15b99b4dd8d9eb48a59b130b40a94d7b02', 'latest', 'game', 'glock 18c data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/glock_54_data.json', 1791, '35f1d2132a3b37f7b0a7963404ed4c8064208e8ad363dcc3a344bbb20b30ac00', 'latest', 'game', 'glock 54 data', NULL, FALSE),
 ('tacz/maxstuff/data/maxstuff/data/guns/glock_bulpup_data.json', 1633, '351b562a691d2a13eb4f64eea0d729c32dcb6b0939dc9f9f878ed257c7754c9a', 'latest', 'game', 'glock bulpup data', NULL, FALSE),
@@ -2499,12 +2503,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/maxstuff/data/tacz/tacz_tags/attachments/allow_attachments/aug.json', 21, 'd4260e9b2a20d809b77242a433a8ef8d75ffbf55babd8fefbf8d779ef6de3248', 'latest', 'game', 'aug', NULL, FALSE),
 ('tacz/maxstuff/data/tacz/tacz_tags/attachments/allow_attachments/deagle.json', 85, '0ed401c41ab17754ef7fed2beefdf5b07c8d56f5e887243ab2eee3e40b3943ec', 'latest', 'game', 'deagle', NULL, FALSE),
 ('tacz/maxstuff/data/tacz/tacz_tags/attachments/allow_attachments/deagle_golden.json', 242, '5181067ee0a72125507dd1f9b28542794a7b1d8da1a327013978bbba100b70a5', 'latest', 'game', 'deagle golden', NULL, FALSE),
-('tacz/maxstuff/data/tacz/tacz_tags/attachments/allow_attachments/m4a1.json', 50, 'db989a5d98c5ac9ab492a8374f8b7be9435ee4f7eb45410c31b0c710340fdb24', 'latest', 'game', 'm4a1', NULL, FALSE),
+('tacz/maxstuff/data/tacz/tacz_tags/attachments/allow_attachments/m4a1.json', 50, 'db989a5d98c5ac9ab492a8374f8b7be9435ee4f7eb45410c31b0c710340fdb24', 'latest', 'game', 'm4a1', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/maxstuff/data/tacz/tacz_tags/attachments/allow_attachments/vector45.json', 95, '0426dcc62d46274a5b3a64d79c035b750816c3e2fecf0c2073bbec4d7ee7c1e0', 'latest', 'game', 'vector45', NULL, FALSE),
 ('tacz/rfp/gunpack.meta.json', 24, '69d8c87de076d7ac713233eca30927b582e76c84345781f69e328f1bac3d632b', 'latest', 'game', 'gunpack.meta', NULL, FALSE),
 ('tacz/rfp/assets/bhp/gunpack_info.json', 220, 'f24a808626bb64a15bfa6864ffe01a03dd3b3bbb46fd189c27e567bf55510121', 'latest', 'game', 'gunpack info', NULL, FALSE),
-('tacz/rfp/assets/bhp/animations/bhp.animation.json', 66228, '69474685ee9aff60d16a42f2613623953aecf558d338f693bf1b8316ea2f6b6a', 'latest', 'game', 'bhp.animation', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/rfp/assets/bhp/animations/bhp.animation.json', 66228, '69474685ee9aff60d16a42f2613623953aecf558d338f693bf1b8316ea2f6b6a', 'latest', 'game', 'bhp.animation', NULL, FALSE),
 ('tacz/rfp/assets/bhp/display/guns/bhp_display.json', 1164, '0cc1c6450577bb1558b1aa055cb2188d57237b7d30f6d4e2fb4444b3af0c13a3', 'latest', 'game', 'bhp display', NULL, FALSE),
 ('tacz/rfp/assets/bhp/geo_models/gun/bhp_geo.json', 308201, 'd045857107bdefd55d121a4cdd9b4e48dae5fabe8d6e1245845053e5ec19b478', 'latest', 'game', 'bhp geo', NULL, FALSE),
 ('tacz/rfp/assets/bhp/lang/en_us.json', 380, '29e6a2083a27681d12bca0cf04c3bdbe2f68dec905dbb24f78b2a09d34c4e24f', 'latest', 'game', 'en us', NULL, FALSE),
@@ -3000,12 +3004,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/rfp/assets/rfp/geo_models/attachment/mg43scope.json', 51683, '1ea5dec38977ebeab6ef301d80b040f66e260b9c42143efbde711d508d987c95', 'latest', 'game', 'mg43scope', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/attachment/scope_acog_ta648.json', 122486, '986a7bee22591038acdce555923d6719cdba85fb1fe2a0e514a1617b96cd7089', 'latest', 'game', 'scope acog ta648', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/attachment/scope_acog_ta648_1.json', 122488, '0244600903d636304dec6cc7a4dbd1d2dcb93271e5a42d6728d473029d4a97e6', 'latest', 'game', 'scope acog ta648 1', NULL, FALSE),
-('tacz/rfp/assets/rfp/geo_models/attachment/ta648_rmr.json', 149531, '82a61097f0b2b39b1d29fa6992317bb55ae3e05b6edfdb306fb7a2c394785282', 'latest', 'game', 'ta648 rmr', NULL, FALSE),
+('tacz/rfp/assets/rfp/geo_models/attachment/ta648_rmr.json', 149531, '82a61097f0b2b39b1d29fa6992317bb55ae3e05b6edfdb306fb7a2c394785282', 'latest', 'game', 'ta648 rmr', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/rfp/assets/rfp/geo_models/gun/6p41bp_geo.json', 506505, 'be6a96f50d033ee13b9fabd17632bf9cf0cef97d47af4a9fd996d6ccef3873ca', 'latest', 'game', '6p41bp geo', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/gun/dshkm_geo.json', 566314, '6089fa9ce698e67e78fa0eeb5897da203f034ec019a18e68127770dbdbc367a6', 'latest', 'game', 'dshkm geo', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/gun/lwmmg_geo.json', 519492, '3af919f7943a466dbaac8053982b9db60be9875c9ea554749eec1a1c9a172158', 'latest', 'game', 'lwmmg geo', NULL, FALSE),
-('tacz/rfp/assets/rfp/geo_models/gun/m249_t_geo.json', 336224, '0d7cfba4cabdc6c480e85047084088c21e1fff1c906de98b57de023eb4742e86', 'latest', 'game', 'm249 t geo', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/rfp/assets/rfp/geo_models/gun/m249_t_geo.json', 336224, '0d7cfba4cabdc6c480e85047084088c21e1fff1c906de98b57de023eb4742e86', 'latest', 'game', 'm249 t geo', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/gun/m2hb_geo.json', 984752, '51b3a8cd5f4822f579a2449cef52bcb5bc4e962a50e34b46c41d6da6c2702c14', 'latest', 'game', 'm2hb geo', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/gun/mg43_geo.json', 492156, 'dd7f2d2732709448aca9f2d8452ff3c4aa01bca7fbd00b418b5f4087bdf36767', 'latest', 'game', 'mg43 geo', NULL, FALSE),
 ('tacz/rfp/assets/rfp/geo_models/gun/reapr_geo.json', 979584, 'a34081edf3626d440ec892790989168be5d845c0e52f4d70d306bc508e6443d8', 'latest', 'game', 'reapr geo', NULL, FALSE),
@@ -3501,12 +3505,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/assets/tacz/display/ammo/9mm_display.json', 486, 'c43e0821c70a27df9a3f1d8620a189a7ffbeab86cc6d525f7c78960acafc4fea', 'latest', 'game', '9mm display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/ammo/rpg_rocket_display.json', 1028, 'c6040f3c5f5abe2182cd82a93a05aa2124de0a49561730874a769c38b00de4c3', 'latest', 'game', 'rpg rocket display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/ammo_mod_fmj_display.json', 195, '813c673849dc82f326ef00d986293fb78fb430a718e936dce69a31bc0e1a3947', 'latest', 'game', 'ammo mod fmj display', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/display/attachments/ammo_mod_he_display.json', 194, '588f3498fc81550c97c464fadf6c8042067f390e24c85d0c2b56b2fb6e2b85de', 'latest', 'game', 'ammo mod he display', NULL, FALSE),
+('tacz/tacz_default_gun/assets/tacz/display/attachments/ammo_mod_he_display.json', 194, '588f3498fc81550c97c464fadf6c8042067f390e24c85d0c2b56b2fb6e2b85de', 'latest', 'game', 'ammo mod he display', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/ammo_mod_hp_display.json', 194, '87c00c3c4002f68bb8555b9caacc91641b9f3c4bf55a1c1b30aaf57be903939f', 'latest', 'game', 'ammo mod hp display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/ammo_mod_i_display.json', 193, '7b87b25ba566b1dbbf0c4460585698be90fd7f40bc8efc9b7406a6722fc85080', 'latest', 'game', 'ammo mod i display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/ammo_mod_slug_display.json', 196, 'd842388627f30a47c28861b147e7baf356a11fee2ce4eb52898add582f831454', 'latest', 'game', 'ammo mod slug display', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/display/attachments/bayonet_6h3_display.json', 297, 'ef0f2ac54e1483c55862da8af9f36d444a4b645a2b859f4eb23518466c83ec2a', 'latest', 'game', 'bayonet 6h3 display', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/assets/tacz/display/attachments/bayonet_6h3_display.json', 297, 'ef0f2ac54e1483c55862da8af9f36d444a4b645a2b859f4eb23518466c83ec2a', 'latest', 'game', 'bayonet 6h3 display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/bayonet_m9_display.json', 294, '12f01ada094c3a7dab256864a9a606be1daaae3943b149a9bc70aeff7de7804b', 'latest', 'game', 'bayonet m9 display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/deagle_golden_long_barrel_display.json', 319, 'ceef135bc04ef9b11c10ba82ca0fa0fe1a9ff04f70dfdc2e5a1e0a0782b82e2d', 'latest', 'game', 'deagle golden long barrel display', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/display/attachments/extended_mag_1_display.json', 191, 'b22f5a5da0c424359603318005fee05749d58cacf72223d009fd948c4783bfad', 'latest', 'game', 'extended mag 1 display', NULL, FALSE),
@@ -4002,12 +4006,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_end.ogg', 35471, '8f925a11b27edd65f5e8c0306c3da6bb99b4071e1284c194b19881c75784b009', 'latest', 'game', 'awp inspect end', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_fast_mvmnt.ogg', 34923, '93431557eddc7d1150626cc4f443646499d3b403830f3cd6135c6700fb84aaed', 'latest', 'game', 'awp inspect fast mvmnt', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_fast_tilt.ogg', 12460, 'e2efcfc0d67b9c3709041d4b4222d47d0a458c558aa3f81f008b87b64d70f9c3', 'latest', 'game', 'awp inspect fast tilt', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_loadround.ogg', 19871, '0326313f4f7c5d69774015b1b256e54d1bd24d476a8f75b5f15b77dbfa91f029', 'latest', 'game', 'awp inspect loadround', NULL, FALSE),
+('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_loadround.ogg', 19871, '0326313f4f7c5d69774015b1b256e54d1bd24d476a8f75b5f15b77dbfa91f029', 'latest', 'game', 'awp inspect loadround', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_load_mvmnt.ogg', 29751, '7d7e7167ca2a74dabbf02f2831ef9a088a9744f460befba206c9afb8810a5ca3', 'latest', 'game', 'awp inspect load mvmnt', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_maghit.ogg', 13514, '85aaf944b6334b64a4906718f3551de8a58f3cf31a543ee844de8ed85bf6b7c7', 'latest', 'game', 'awp inspect maghit', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_maghit_01.ogg', 24345, '49d7381b3f01c341997f15da9990f575de0204687373cfc94189d77606250162', 'latest', 'game', 'awp inspect maghit 01', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_magin_01.ogg', 22095, '119f645800be939eb0d49235902ef269ade20664db7cee27ba11ad29f6860e75', 'latest', 'game', 'awp inspect magin 01', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_magin_01.ogg', 22095, '119f645800be939eb0d49235902ef269ade20664db7cee27ba11ad29f6860e75', 'latest', 'game', 'awp inspect magin 01', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_magin_02.ogg', 17894, '7c190555bdea0d6f8e136814d72ac14d06f016f206dca24acc9fa47216bfad22', 'latest', 'game', 'awp inspect magin 02', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_mag_tilt.ogg', 15891, 'c515b3c8539994aacb59de95c0f8bac04944ffa5e24e5d6325fdefd489b99bdf', 'latest', 'game', 'awp inspect mag tilt', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/ai_awp/awp_inspect_raise.ogg', 44676, '7655da6cc40ec8207bcf0856f0b3beb6219a848435e2022eacc8c77390b25698', 'latest', 'game', 'awp inspect raise', NULL, FALSE),
@@ -4503,12 +4507,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/lonetrail/breach_silence.ogg', 114366, 'f7e54342eacf6e3c59dd1bad4d75717140b1aedaf07dbbb4cddbae7ff8f3a07c', 'latest', 'game', 'breach silence', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/lonetrail/breach_silence_3p.ogg', 97239, '6ba2c78f86c783b8a35c1cb61f2d3fea74a32e7672696d3d4eb06ffd33028ef2', 'latest', 'game', 'breach silence 3p', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/cloth_move_1.ogg', 15856, 'cf7b48aa47776740c89efe88fe824875204e5d701108cf9829c31a3a497ee950', 'latest', 'game', 'cloth move 1', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/cloth_move_4.ogg', 10403, 'a721521a5747c33d3ab72da5df82e770113b7da00e011b48c8fd6290f3a64546', 'latest', 'game', 'cloth move 4', NULL, FALSE),
+('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/cloth_move_4.ogg', 10403, 'a721521a5747c33d3ab72da5df82e770113b7da00e011b48c8fd6290f3a64546', 'latest', 'game', 'cloth move 4', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_bulletinbore.ogg', 14791, '70f346fa7b2b7108533afc6ddb38cbbc3aa9c30a6c0c410c970bf52f4bbe3564', 'latest', 'game', 'm1014 bulletinbore', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_draw.ogg', 27355, '7a267edd1c44a03a2687f173cd06a7f7a9c51f084ed92fd4406349a6251c18fc', 'latest', 'game', 'm1014 draw', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_inspect_end.ogg', 29813, 'cfc599e358285774a2954942426424bbf477d7c6e9d886a63016f1d898bd3601', 'latest', 'game', 'm1014 inspect end', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_move1.ogg', 23387, 'ca2173cd8f4538c18a5c0d6006c4950479d4027104ec7640ed5908b025ebd362', 'latest', 'game', 'm1014 move1', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_move1.ogg', 23387, 'ca2173cd8f4538c18a5c0d6006c4950479d4027104ec7640ed5908b025ebd362', 'latest', 'game', 'm1014 move1', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_move2.ogg', 15681, '3863a6103fce67128a138233eed79424e5e338f411e4f6a437da2f3d1105ccf1', 'latest', 'game', 'm1014 move2', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_move3.ogg', 22672, '69b99d67391818ef88f884030a54926941ec9df112a3be0c5d766b269e8c6f94', 'latest', 'game', 'm1014 move3', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/m1014/m1014_move4.ogg', 28502, '03510434d74a50e8138a735ab868fa2cf7d92370a2633ecd1f1a69108dcb5ddc', 'latest', 'game', 'm1014 move4', NULL, FALSE),
@@ -5004,12 +5008,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/rpk/rpk_shoot.ogg', 147202, '07207708dbf3e453534c1ac5faf5980a8ff252481dd1c43c2195c7306641c003', 'latest', 'game', 'rpk shoot', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/rpk/rpk_shoot_3p.ogg', 31927, '6e041b709020e3d032eef5f33491eab1a1a54e21e171c2c341b97b822381039f', 'latest', 'game', 'rpk shoot 3p', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/rpk/rpk_silence.ogg', 153750, '0b6a9f3587fff039e01a99315601f7dcc78864b3f6af4356bccedc25cfbc4276', 'latest', 'game', 'rpk silence', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/tacz_sounds/rpk/rpk_silence_3p.ogg', 30172, '9324dec88e492b5bbf6529263c96d9139b074d8c90198c79f4aad34b0fd89d7a', 'latest', 'game', 'rpk silence 3p', NULL, FALSE),
+('tacz/tacz_default_gun/assets/tacz/tacz_sounds/rpk/rpk_silence_3p.ogg', 30172, '9324dec88e492b5bbf6529263c96d9139b074d8c90198c79f4aad34b0fd89d7a', 'latest', 'game', 'rpk silence 3p', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_branched_reload_magin.ogg', 23812, '17d81d4e2b5a927a656949803f55ad6f7a0634b81da21fda3c8eb7b91d01f3d0', 'latest', 'game', 'p05 ar schotel branched reload magin', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_boltback.ogg', 21712, 'db7f534383c43fcc90bfd4d1e22e0c20aacdedea445db5df532b3041fdb63bf1', 'latest', 'game', 'p05 ar schotel inspect boltback', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_boltclose.ogg', 14370, '449e1c3c21c981de582f411815be3a3d1361a219aafb8da22bd8af0d54f6dcea', 'latest', 'game', 'p05 ar schotel inspect boltclose', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_empty_boltback.ogg', 20698, '607a8160b5758a12ddc4de9614c1d8681c6d57be54394ffcce667591d1dfce1b', 'latest', 'game', 'p05 ar schotel inspect empty boltback', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_empty_boltback.ogg', 20698, '607a8160b5758a12ddc4de9614c1d8681c6d57be54394ffcce667591d1dfce1b', 'latest', 'game', 'p05 ar schotel inspect empty boltback', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_empty_boltback2.ogg', 27225, '28d935395dbdd317540936e6d5ce23f5ae231da910e0c4a425fe1a344ea5e772', 'latest', 'game', 'p05 ar schotel inspect empty boltback2', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_empty_boltclose.ogg', 15770, '415df77f0d5584e3fc70724e8a5ce5294e81a610755b40ec0d8ff0b3d63a2697', 'latest', 'game', 'p05 ar schotel inspect empty boltclose', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/tacz_sounds/scar_h/p05_ar_schotel_inspect_empty_charge.ogg', 15570, 'd9f373e10ab93330e41e7ba0bfe683559bbdfabc9de372d67705b6ad4aef468b', 'latest', 'game', 'p05 ar schotel inspect empty charge', NULL, FALSE),
@@ -5505,12 +5509,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_acro_rifle.png', 7408, 'a3510d7768f0ba972c8ad0ebd64692e81f0d275e2c12e2439c318a2540db1c01', 'latest', 'game', 'sight acro rifle', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_coyote.png', 4585, '36d1198c2d2a62c2f0e7389dcf7866b586dba87ae133d69ec0e0cc9cc58e7069', 'latest', 'game', 'sight coyote', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_deltapoint_pistol.png', 5304, '835ea8c4f86dbb50dbcf110ee8048cb02432d13ccec614a48b09f1bdf83a932e', 'latest', 'game', 'sight deltapoint pistol', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_deltapoint_rifle.png', 7564, '39b59572e81a963ea5b786cebe848bcb1826e8b9bdb23c1ace9f7584baf29eab', 'latest', 'game', 'sight deltapoint rifle', NULL, FALSE),
+('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_deltapoint_rifle.png', 7564, '39b59572e81a963ea5b786cebe848bcb1826e8b9bdb23c1ace9f7584baf29eab', 'latest', 'game', 'sight deltapoint rifle', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_exp3.png', 7768, '5eea9f5e41ad147d202bcc44ed17255b35915bc66cb4dfb7dbb72eb348275b2b', 'latest', 'game', 'sight exp3', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_fastfire_pistol.png', 5337, 'c14a908c115aea3b6ac84d1fbd1f19e0e8d7655ffd3bb8237e449611d404a68d', 'latest', 'game', 'sight fastfire pistol', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_fastfire_rifle.png', 7557, '6a1a38b55806459c60946a2995cb2c33de1a590f83cea1518fef1d41b8a171aa', 'latest', 'game', 'sight fastfire rifle', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_okp7.png', 5408, 'ebf23bbf5e0aed5c23e9339448b02e0fff02d8683042e719eb6a263eaf994920', 'latest', 'game', 'sight okp7', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_okp7.png', 5408, 'ebf23bbf5e0aed5c23e9339448b02e0fff02d8683042e719eb6a263eaf994920', 'latest', 'game', 'sight okp7', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_p90.png', 5270, '0ca6cc997f9738ec3c36ce992d4e654246e0462bd9a80df5b681c6c7ad6ba519', 'latest', 'game', 'sight p90', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_pk06_pistol.png', 5136, 'fdf177edada16d21f89ed9522af559fa8a23f2e1bc9fd5b4b8bbb7be6d016205', 'latest', 'game', 'sight pk06 pistol', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_pk06_rifle.png', 7182, '5318364068db370dc23abcfc1fb1a6087781b2d67d37d473bd8fb166fab321b5', 'latest', 'game', 'sight pk06 rifle', NULL, FALSE),
@@ -6006,12 +6010,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m870_n.png', 3212, '8609724d30f44fd14413373c0b7e407b53591d7cf7341ec5ee700285fd07912d', 'latest', 'game', 'm870 n', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m870_s.png', 4095, '6ec0dc3cb24ef8781d2e70b5563de4f02af4d39c997acbe9a4a5c6c22df79000', 'latest', 'game', 'm870 s', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m95.png', 27033, 'f9412a32fdd553d173f43df17041d7e4dec145ffd9f99832130b9d1f6be1ed82', 'latest', 'game', 'm95', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m95_n.png', 48794, '418a2b24bd3339ef5bc917b5bfd7b692c6b747b5a9939501456f051924e488a4', 'latest', 'game', 'm95 n', NULL, FALSE),
+('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m95_n.png', 48794, '418a2b24bd3339ef5bc917b5bfd7b692c6b747b5a9939501456f051924e488a4', 'latest', 'game', 'm95 n', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m95_s.png', 11460, '75a9f571598d85ddd6b15da81eba2f39b5fd4c4b1f5262447309a0763e3db7d7', 'latest', 'game', 'm95 s', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m9a4.png', 11454, 'f8891f6b1491648cb5e10b33fe44fea2675a5ae182c1ea9f478061909da65268', 'latest', 'game', 'm9a4', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m9a4_s.png', 9970, 'fb5183e6cbcab3dbac2da5aebfe183dcbd652b4486bbf68240580311f0cf171d', 'latest', 'game', 'm9a4 s', NULL, FALSE),
-('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/minigun.png', 22666, 'b9622bbfbbbf1ed69df3b47778289bee302740d185d376fc811ca236d6ef25aa', 'latest', 'game', 'minigun', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/minigun.png', 22666, 'b9622bbfbbbf1ed69df3b47778289bee302740d185d376fc811ca236d6ef25aa', 'latest', 'game', 'minigun', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/minigun_n.png', 27876, '1d3b9bb1f122406e14f58c6f8192f3e7f8a9370f3a87e325551717d1e9d4f390', 'latest', 'game', 'minigun n', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/minigun_s.png', 10717, '6826ae92595159270c454bed900d40e57476080ba6fceb726ed3f56e6333e8c2', 'latest', 'game', 'minigun s', NULL, FALSE),
 ('tacz/tacz_default_gun/assets/tacz/textures/gun/uv/mk14.png', 26905, '1524643ac3841ea71802b95a6a3a1f593a9ef8fd069dd20177f7b7ef4746a46a', 'latest', 'game', 'mk14', NULL, FALSE),
@@ -6507,12 +6511,12 @@ INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/grip_vertical_talon.json', 345, 'd5d7458d68634bac53f567e10830a4cda4574c56745e3b75617ef904641811c8', 'latest', 'game', 'grip vertical talon', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/laser_compact.json', 345, '7522d21be215198ebf044d3797e18095ee6aaaadb2ddee30b36a0d8fdc0d8437', 'latest', 'game', 'laser compact', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/laser_lopro.json', 344, 'd262c962bc561dcca6dc82e0ae9556a0900e4a37493936ff4734d0525d5d6759', 'latest', 'game', 'laser lopro', NULL, FALSE),
-('tacz/tacz_default_gun/data/tacz/recipes/attachments/laser_nightstick.json', 348, '65b3729232d43dd789b3220850e0a9c421c9cf235da6960242d2d0e8cb206e04', 'latest', 'game', 'laser nightstick', NULL, FALSE),
+('tacz/tacz_default_gun/data/tacz/recipes/attachments/laser_nightstick.json', 348, '65b3729232d43dd789b3220850e0a9c421c9cf235da6960242d2d0e8cb206e04', 'latest', 'game', 'laser nightstick', NULL, FALSE);
+INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/laser_peq6.json', 441, '5af7ff84c1244971e8493191e3ac79b8efa557a88d347b2afc68e586d45fdfeb', 'latest', 'game', 'laser peq6', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/light_extended_mag_1.json', 253, 'fe4da31584a845156800af78049c4ab09d5652b7e9fb78aa31c07b25fd3ef341', 'latest', 'game', 'light extended mag 1', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/light_extended_mag_2.json', 349, '59851f7e7191c4070382ea43a1820a3d2b7b3c9d0cedd869fab8f086e40d5da9', 'latest', 'game', 'light extended mag 2', NULL, FALSE),
-('tacz/tacz_default_gun/data/tacz/recipes/attachments/light_extended_mag_3.json', 445, '7d83aaee6b645dbcf03b1d77595ef34cba33b40f1e4b7bfae18b0e5c89053de6', 'latest', 'game', 'light extended mag 3', NULL, FALSE);
-INSERT INTO file_manifests (file_path,file_size,sha256,version,category,mod_name,mod_description,mod_optional) VALUES
+('tacz/tacz_default_gun/data/tacz/recipes/attachments/light_extended_mag_3.json', 445, '7d83aaee6b645dbcf03b1d77595ef34cba33b40f1e4b7bfae18b0e5c89053de6', 'latest', 'game', 'light extended mag 3', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/muzzle_brake_cthulhu.json', 350, '140c9be0c5ca61348716d103e9eb7aa87b78fdbcdfcc898e96125e6874c0f3a9', 'latest', 'game', 'muzzle brake cthulhu', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/muzzle_brake_cyclone_d2.json', 353, 'aa2ff5ad1b70f36d704914705fcef88190c2b87f13be5fc934003700fe5eec3c', 'latest', 'game', 'muzzle brake cyclone d2', NULL, FALSE),
 ('tacz/tacz_default_gun/data/tacz/recipes/attachments/muzzle_brake_mastiff_sg.json', 353, '64a09c10e746e279af5d85570bd9e366d04f772221bf372b4a31cfa02b5a7eb7', 'latest', 'game', 'muzzle brake mastiff sg', NULL, FALSE),

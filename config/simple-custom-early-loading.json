@@ -1,1 +1,236 @@
-{"elements":[{"image":"pwp_background.png","position":{"position_anchor":"TOP_LEFT","position_unit":"PIXELS","x":0,"y":0,"size_unit":"PERCENTAGE","width":100,"height":100}},{"image":"pwp_logo.png","position":{"position_anchor":"CENTER","position_unit":"PERCENTAGE","x":50,"y":50,"size_unit":"PERCENTAGE","width":35}}],"progress_bar":{"bar_count":3,"position":{"position_anchor":"TOP_CENTER","position_unit":"PERCENTAGE","x":50,"y":65}},"log_messages":false,"forge_version":false,"anvil":false,"performance_bar":false}
+{
+    "elements":  [
+                     {
+                         "image":  [
+                                       "pwp_loading_0.png",
+                                       "pwp_loading_1.png",
+                                       "pwp_loading_2.png"
+                                   ],
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  0,
+                                          "y":  0,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  100,
+                                          "height":  100
+                                      }
+                     },
+                     {
+                         "image":  [
+                                       "pwp_intro_typo.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng",
+                                       "pwp_intro.apng"
+                                   ],
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  28.2292,
+                                          "y":  26.8519,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  43.4896,
+                                          "height":  31.5741
+                                      }
+                     },
+                     {
+                         "image":  "pwp_corner_tl.apng",
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  2.5,
+                                          "y":  4.4444,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  5.8333,
+                                          "height":  10.3704
+                                      }
+                     },
+                     {
+                         "image":  "pwp_corner_tr.apng",
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  91.6667,
+                                          "y":  4.4444,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  5.8333,
+                                          "height":  10.3704
+                                      }
+                     },
+                     {
+                         "image":  "pwp_corner_br.apng",
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  91.6667,
+                                          "y":  85.1852,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  5.8333,
+                                          "height":  10.3704
+                                      }
+                     },
+                     {
+                         "image":  "pwp_corner_bl.apng",
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  2.5,
+                                          "y":  85.1852,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  5.8333,
+                                          "height":  10.3704
+                                      }
+                     },
+                     {
+                         "image":  "pwp_shine.apng",
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  37.1354,
+                                          "y":  33.1481,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  25.7292,
+                                          "height":  15.5556
+                                      }
+                     },
+                     {
+                         "image":  "pwp_progress.apng",
+                         "type":  "TOTAL_LOADING_IMAGE",
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  29.6875,
+                                          "y":  50.463,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  40.5729,
+                                          "height":  2.7778
+                                      }
+                     },
+                     {
+                         "image":  [
+                                       "pwp_radar_pigeon.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng",
+                                       "pwp_radar.apng"
+                                   ],
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  87.0833,
+                                          "y":  77.037,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  8.75,
+                                          "height":  15.5556
+                                      }
+                     },
+                     {
+                         "image":  [
+                                       "pwp_egg_pigeon.apng",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png",
+                                       "pwp_none.png"
+                                   ],
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  0,
+                                          "y":  5.5556,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  100,
+                                          "height":  20.3704
+                                      }
+                     },
+                     {
+                         "image":  "pwp_outro_streak.apng",
+                         "display_conditions":  [
+                                                    {
+                                                        "type":  "LOADING_PERCENTAGE",
+                                                        "minimum":  80,
+                                                        "minimum_inclusive":  true,
+                                                        "maximum":  100,
+                                                        "maximum_inclusive":  true,
+                                                        "hold_after_trigger":  true
+                                                    }
+                                                ],
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  0,
+                                          "y":  47.7778,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  100,
+                                          "height":  8.1481
+                                      }
+                     },
+                     {
+                         "image":  "pwp_outro_logo.apng",
+                         "display_conditions":  [
+                                                    {
+                                                        "type":  "LOADING_PERCENTAGE",
+                                                        "minimum":  80,
+                                                        "minimum_inclusive":  true,
+                                                        "maximum":  100,
+                                                        "maximum_inclusive":  true,
+                                                        "hold_after_trigger":  true
+                                                    }
+                                                ],
+                         "position":  {
+                                          "position_anchor":  "TOP_LEFT",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  32.1354,
+                                          "y":  29.7222,
+                                          "size_unit":  "PERCENTAGE",
+                                          "width":  35.625,
+                                          "height":  22.3148
+                                      }
+                     }
+                 ],
+    "progress_bar":  {
+                         "bar_count":  3,
+                         "position":  {
+                                          "position_anchor":  "TOP_CENTER",
+                                          "position_unit":  "PERCENTAGE",
+                                          "x":  50,
+                                          "y":  65
+                                      }
+                     },
+    "log_messages":  false,
+    "forge_version":  false,
+    "anvil":  false,
+    "performance_bar":  false
+}

@@ -8,3 +8,6 @@ config/bbs/movies/
 # Временные файлы
 *.tmp
 *.bak
+
+# Больше 100 МБ: лежат в релизе 'files', не в git (gen.ps1)
+mods/fcp-2.0.0.jar

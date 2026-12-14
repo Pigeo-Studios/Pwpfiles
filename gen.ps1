@@ -1,4 +1,4 @@
-param(
+﻿param(
     [switch]$Release = $true
 )
 
@@ -87,6 +87,17 @@ function Get-IconUrl($relPath, $metadataMap) {
     return $null
 }
 
+# ── Большие файлы: raw GitHub не отдаёт файлы больше 100 МБ, git их не принимает ──
+# Такой файл лежит здесь же (для хеша), но не в git, а в релизе Pwpfiles с тегом $BigTag;
+# в манифест идёт поле url — лаунчер качает оттуда (только релизы Pigeo-Studios/Pwpfiles).
+$BigLimit = 95MB
+$BigTag = "files"
+$BigBase = "https://github.com/Pigeo-Studios/Pwpfiles/releases/download/$BigTag"
+function Get-AssetName($fileName) {
+    # GitHub заменяет пробелы в именах файлов релиза на точки
+    return ($fileName -replace ' ', '.')
+}
+
 # ── Main ──
 Write-Host "=== Manifest Generator ===" -ForegroundColor Cyan
 Write-Host "Scanning: $serverDir" -ForegroundColor Gray
@@ -119,6 +130,7 @@ $shaderMeta.GetEnumerator() | ForEach-Object { $allMeta[$_.Key] = $_.Value }
 $resourceMeta.GetEnumerator() | ForEach-Object { $allMeta[$_.Key] = $_.Value }
 
 $jsonFiles = @()
+$bigFiles = @()
 
 foreach ($f in $files) {
     $rel = $f.FullName.Substring($serverDir.Length + 1).Replace("\", "/")
@@ -139,6 +151,12 @@ foreach ($f in $files) {
 
     $iconUrl = Get-IconUrl $rel $allMeta
     if ($iconUrl) { $entry.icon_url = $iconUrl }
+
+    if ($f.Length -gt $BigLimit) {
+        $asset = Get-AssetName $f.Name
+        $entry.url = "$BigBase/" + [Uri]::EscapeDataString($asset)
+        $bigFiles += [pscustomobject]@{ Rel = $rel; Asset = $asset; Path = $f.FullName }
+    }
 
     $jsonFiles += $entry
 }
@@ -176,4 +194,21 @@ $jsonPath = Join-Path $serverDir "manifest.json"
 [System.IO.File]::WriteAllText($jsonPath, $jsonOutput, [System.Text.UTF8Encoding]::new($false))
 Write-Output "JSON manifest: $jsonPath ($($files.Count) files)"
 
-Write-Output "=== Done ===" -ForegroundColor Cyan
+# Большие файлы — в .gitignore (git их не примет) и список, что залить в релиз
+if ($bigFiles.Count -gt 0) {
+    $ignorePath = Join-Path $serverDir ".gitignore"
+    $ignore = if (Test-Path $ignorePath) { Get-Content $ignorePath -Encoding UTF8 } else { @() }
+    $add = @()
+    foreach ($b in $bigFiles) { if ($ignore -notcontains $b.Rel) { $add += $b.Rel } }
+    if ($add.Count -gt 0) {
+        if ($ignore -notcontains "# Больше 100 МБ: лежат в релизе '$BigTag', не в git (gen.ps1)") {
+            $add = @("", "# Больше 100 МБ: лежат в релизе '$BigTag', не в git (gen.ps1)") + $add
+        }
+        [System.IO.File]::AppendAllText($ignorePath, (($add -join "`n") + "`n"), [System.Text.UTF8Encoding]::new($false))
+    }
+    Write-Host ""
+    Write-Host "Залить в релиз GitHub с тегом '$BigTag' (https://github.com/Pigeo-Studios/Pwpfiles/releases):" -ForegroundColor Yellow
+    foreach ($b in $bigFiles) { Write-Host ("  {0}  ({1:N0} МБ)" -f $b.Path, ((Get-Item -LiteralPath $b.Path).Length / 1MB)) -ForegroundColor Yellow }
+}
+
+Write-Host "=== Done ===" -ForegroundColor Cyan
