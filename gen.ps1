@@ -189,8 +189,15 @@ $sb.ToString() | Out-File -LiteralPath $sqlOutput -Encoding UTF8
 Write-Output "SQL seed: $sqlOutput ($($files.Count) files)"
 
 # Write JSON manifest
-$jsonOutput = @{ files = $jsonFiles } | ConvertTo-Json -Compress -Depth 10
 $jsonPath = Join-Path $serverDir "manifest.json"
+# Номер выпуска: лаунчер не примет подписанный манифест со СТАРЫМ номером, даже если его подсунули вместо нового.
+# Растёт сам (секунды UTC) и не уменьшается, если часы на этом ПК отстали.
+$serial = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+if (Test-Path -LiteralPath $jsonPath) {
+    $prev = [regex]::Match([System.IO.File]::ReadAllText($jsonPath), '"serial"\s*:\s*(\d+)')
+    if ($prev.Success) { $serial = [Math]::Max($serial, [long]$prev.Groups[1].Value + 1) }
+}
+$jsonOutput = [ordered]@{ serial = $serial; files = $jsonFiles } | ConvertTo-Json -Compress -Depth 10
 [System.IO.File]::WriteAllText($jsonPath, $jsonOutput, [System.Text.UTF8Encoding]::new($false))
 Write-Output "JSON manifest: $jsonPath ($($files.Count) files)"
 

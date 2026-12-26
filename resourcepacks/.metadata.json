@@ -1,3 +1,16 @@
 {
-  "mods": []
+  "mods": [
+    {
+      "file": "Faithful-32x-1.20.1.zip",
+      "mod_name": "Чёткие текстуры",
+      "mod_description": "Faithful 32x: блоки вдвое подробнее",
+      "default_enabled": false
+    },
+    {
+      "file": "[Compressed] Alternative Rain Sounds 1.20-1.20.1.zip",
+      "mod_name": "Мягкий звук дождя",
+      "mod_description": "Вместо резкого шума Minecraft",
+      "default_enabled": false
+    }
+  ]
 }

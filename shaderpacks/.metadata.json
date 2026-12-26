@@ -1,3 +1,22 @@
 {
-  "mods": []
+  "mods": [
+    {
+      "file": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "mod_name": "Bliss",
+      "mod_description": "",
+      "default_enabled": false
+    },
+    {
+      "file": "ComplementaryReimagined_r5.8.1.zip",
+      "mod_name": "Complementary",
+      "mod_description": "",
+      "default_enabled": false
+    },
+    {
+      "file": "photon_v1.3b.zip",
+      "mod_name": "Photon",
+      "mod_description": "",
+      "default_enabled": false
+    }
+  ]
 }

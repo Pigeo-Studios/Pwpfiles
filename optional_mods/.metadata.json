@@ -1,6 +1,12 @@
 {
   "mods": [
     {
+      "file": "reforgedplaymod-1.20.1-0.3.1.jar",
+      "mod_name": "Запись боёв",
+      "mod_description": "Мод ReplayMod: пересмотреть бой с любой камеры",
+      "default_enabled": false
+    },
+    {
       "file": "AmbientEnvironment-forge-1.20.1-11.0.0.1.jar",
       "mod_name": "Ambient Environment",
       "mod_description": "Добавляет атмосферные звуки и эффекты окружения: пение птиц, ветер, гром",
